@@ -27,6 +27,12 @@ Diagrams are draw.io saved as `.drawio.svg`; small inline diagrams are Mermaid.
 
 A git tag, `docs/stages/stage-N.md`, diagrams updated if the design changed, and at least one ADR.
 
+## Workflow
+
+- `main` is protected by a ruleset: every change goes through a pull request (no approvals required; status checks are added in Stage 2). No force-push, no deletion.
+- Branch names: `stage-N/short-topic`. Claude opens PRs but doesn't merge them: the owner reviews and merges.
+- Issues for threats use the `threat` label; work is grouped into the `Stage N` milestones.
+
 ## Commands
 
 - `pre-commit install` once per clone; `pre-commit run --all-files` to check everything.
