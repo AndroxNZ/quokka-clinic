@@ -1,0 +1,5 @@
+# Normalise line endings (repo is edited from both WSL and Windows)
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.pdf binary
